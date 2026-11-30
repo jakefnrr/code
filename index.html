@@ -368,12 +368,13 @@ footer{
     <section class="section">
         <div class="label">ALL PROJECTS</div>
         <div class="top">
-            <a href="GrindHub/" id="grind" class="corner-btn"><span class="bigicon">⚡</span><span class="btn-label">Grind Hub</span></a>
-            <a href="Money/" class="corner-btn"><span class="bigicon">💰</span>Money</a>
-            <a href="NexusIDE/" class="corner-btn"><span class="bigicon">💻</span>Nexus IDE</a>
+            <a href="GrindHub/index.html" id="grind" class="corner-btn"><span class="bigicon">⚡</span><span class="btn-label">Grind Hub</span></a>
+            <a href="Money/index.html" class="corner-btn"><span class="bigicon">💰</span>Money</a>
+            <a href="NexusIDE/index.html" class="corner-btn"><span class="bigicon">💻</span>Nexus IDE</a>
             <a href="ai.html" class="corner-btn"><span class="bigicon">🤖</span>Jake AI</a>
-            <a href="Japanese/" class="corner-btn"><span class="bigicon">🗾</span>Japanese</a>
+            <a href="Japanese/index.html" class="corner-btn"><span class="bigicon">🗾</span>Japanese</a>
             <a href="GodotGames/index.html" class="corner-btn"><span class="bigicon">🎮</span>Godot Games</a>
+            <a href="arcade/index.html" class="corner-btn"><span class="bigicon">🕹️</span>Arcade</a>
         </div>
         <div id="projects" class="grid"></div>
     </section>
@@ -409,8 +410,7 @@ const projects = [
     ["Massage","Massage/index.html","💆"],
     ["Notes","Notes/index.html","📝"],
     ["Siam Smart Home","SiamSmartHome/index.html","🏠"],
-    ["Zoo","Zoo/index.html","🦁"],
-    ["Game","car.html","🚗"]
+    ["Zoo","Zoo/index.html","🦁"]
 ];
 
 const projectsEl = document.getElementById("projects");
@@ -442,7 +442,7 @@ function enterJakeMode(){
         toast.classList.remove("show");
 
         grind.querySelector(".btn-label").textContent="My Grind Hub";
-        grind.href="MyGrindHub/";
+        grind.href="MyGrindHub/index.html";
 
         mode.innerHTML=`
             <div class="mode-title">JAKE MODE ACTIVE</div>
@@ -455,7 +455,7 @@ function enterJakeMode(){
 
 function exitJakeMode(){
     grind.querySelector(".btn-label").textContent="Grind Hub";
-    grind.href="GrindHub/";
+    grind.href="GrindHub/index.html";
 
     mode.innerHTML=`
         <div class="mode-title">JAKE MODE ACCESS</div>
